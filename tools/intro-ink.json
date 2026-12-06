@@ -1,0 +1,172 @@
+{
+  "1c58": {
+    "anchor_x": 320,
+    "start_y": 210,
+    "ink_bounds": [
+      138,
+      218,
+      492,
+      475
+    ]
+  },
+  "1db5": {
+    "anchor_x": 354,
+    "start_y": 14,
+    "ink_bounds": [
+      212,
+      22,
+      486,
+      45
+    ]
+  },
+  "1dda": {
+    "anchor_x": 354,
+    "start_y": 14,
+    "ink_bounds": [
+      236,
+      22,
+      464,
+      45
+    ]
+  },
+  "1dfe": {
+    "anchor_x": 354,
+    "start_y": 14,
+    "ink_bounds": [
+      271,
+      22,
+      427,
+      45
+    ]
+  },
+  "1e19": {
+    "anchor_x": 354,
+    "start_y": 14,
+    "ink_bounds": [
+      283,
+      22,
+      414,
+      45
+    ]
+  },
+  "1e34": {
+    "anchor_x": 354,
+    "start_y": 14,
+    "ink_bounds": [
+      272,
+      22,
+      427,
+      45
+    ]
+  },
+  "1e57": {
+    "anchor_x": 354,
+    "start_y": 14,
+    "ink_bounds": [
+      235,
+      22,
+      465,
+      45
+    ]
+  },
+  "1e71": {
+    "anchor_x": 384,
+    "start_y": 100,
+    "ink_bounds": [
+      301,
+      108,
+      466,
+      131
+    ]
+  },
+  "1e8f": {
+    "anchor_x": 480,
+    "start_y": 200,
+    "ink_bounds": [
+      350,
+      208,
+      610,
+      406
+    ]
+  },
+  "1f08": {
+    "anchor_x": 364,
+    "start_y": 14,
+    "ink_bounds": [
+      270,
+      22,
+      449,
+      80
+    ]
+  },
+  "1f3f": {
+    "anchor_x": 364,
+    "start_y": 14,
+    "ink_bounds": [
+      246,
+      22,
+      482,
+      80
+    ]
+  },
+  "1f7b": {
+    "anchor_x": 364,
+    "start_y": 14,
+    "ink_bounds": [
+      246,
+      22,
+      475,
+      80
+    ]
+  },
+  "1fc0": {
+    "anchor_x": 364,
+    "start_y": 14,
+    "ink_bounds": [
+      245,
+      22,
+      474,
+      80
+    ]
+  },
+  "2003": {
+    "anchor_x": 510,
+    "start_y": 30,
+    "ink_bounds": [
+      403,
+      38,
+      608,
+      388
+    ]
+  },
+  "20b4": {
+    "anchor_x": 376,
+    "start_y": 14,
+    "ink_bounds": [
+      198,
+      22,
+      546,
+      150
+    ]
+  },
+  "2161": {
+    "anchor_x": 376,
+    "start_y": 14,
+    "ink_bounds": [
+      209,
+      22,
+      533,
+      150
+    ]
+  },
+  "220b": {
+    "anchor_x": 376,
+    "start_y": 18,
+    "ink_bounds": [
+      281,
+      26,
+      470,
+      131
+    ]
+  }
+}

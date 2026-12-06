@@ -1,0 +1,26 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Build & release artifacts (distributed via GitHub Releases, not git history)
+releases/*.zip
+releases/*.edpatch
+dist/
+build/
+
+# Local original game files, emulator dumps, and temporary working artifacts
+original/
+emu/
+patched/
+*.uae
+*.ini
+*.log
+*.bin
+*.lst
+*.dat
+*.DAT
+*.MOD
+*.BIN
+!tools/*.json

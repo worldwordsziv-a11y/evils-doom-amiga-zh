@@ -1,0 +1,147 @@
+{
+  "coordinate_space": "WinUAE window capture, 483x438, inclusive pixels. Native placement requires an unscaled capture.",
+  "start_menu": {
+    "capture": "emu/shots/town-start-menu.png",
+    "game_viewport": [
+      34,
+      55,
+      460,
+      389
+    ],
+    "dialogue_inner_box": [
+      39,
+      292,
+      443,
+      386
+    ],
+    "dialogue_scrollbar_keep_out": [
+      444,
+      292,
+      456,
+      388
+    ],
+    "dialogue_top_divider_y": [
+      288,
+      291
+    ],
+    "party_strip_keep_out": [
+      35,
+      241,
+      457,
+      287
+    ],
+    "option_ink_rows": [
+      [
+        297,
+        309
+      ],
+      [
+        318,
+        328
+      ]
+    ]
+  },
+  "new_story": {
+    "capture": "emu/shots/town-entry.png",
+    "game_viewport": [
+      34,
+      55,
+      460,
+      389
+    ],
+    "dialogue_inner_box": [
+      39,
+      292,
+      443,
+      386
+    ],
+    "dialogue_scrollbar_keep_out": [
+      444,
+      292,
+      456,
+      388
+    ],
+    "dialogue_top_divider_y": [
+      288,
+      291
+    ],
+    "party_strip_keep_out": [
+      35,
+      241,
+      457,
+      287
+    ]
+  },
+  "intro_sunset_native": {
+    "capture": "emu/complete-frames/002.png",
+    "coordinate_space": "WinUAE native-resolution image, inclusive pixel bounds",
+    "game_viewport": [
+      66,
+      38,
+      705,
+      539
+    ],
+    "subtitle_anchor_x": 386,
+    "top_left_ink_safe_area": [
+      66,
+      239,
+      705,
+      539
+    ],
+    "speaker_sprite_extension": [
+      66,
+      49,
+      196,
+      229
+    ]
+  },
+  "town_dialogue_native": {
+    "capture": "town/frames/009.png",
+    "coordinate_space": "WinUAE native-resolution image, inclusive bounds",
+    "window_inner": [
+      76,
+      395,
+      678,
+      539
+    ],
+    "game_viewport": [
+      66,
+      38,
+      705,
+      543
+    ],
+    "frame_divider_y": [
+      389,
+      394
+    ],
+    "scrollbar_keep_out": [
+      679,
+      393,
+      703,
+      543
+    ],
+    "party_strip_keep_out": [
+      67,
+      316,
+      704,
+      389
+    ],
+    "text_origin": [
+      82,
+      396
+    ],
+    "cell_width": 8,
+    "row_height": 27,
+    "row_count": 5
+  },
+  "dungeon_log_native": {
+    "capture": "town/menu-frames/037.png",
+    "coordinate_space": "WinUAE native-resolution image, inclusive bounds",
+    "window_inner": [72, 462, 678, 536],
+    "party_strip_keep_out": [72, 308, 710, 458],
+    "status_sprite_keep_out": [678, 463, 711, 496],
+    "row_height": 25,
+    "row_count": 3,
+    "cell_width": 8
+  }
+}
